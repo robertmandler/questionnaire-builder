@@ -1,0 +1,28 @@
+{
+  "title": "Quick Questions",
+  "kicker": "YOUR COMPANY NAME",
+  "intro": "Tap your answers. Takes about a minute.",
+  "send_to": "Robert",
+  "send_sms": "",
+  "send_email": "",
+  "items": [
+    {
+      "t": "First question",
+      "ref": "Section label",
+      "why": "One sentence explaining what you are asking and why it matters to them.",
+      "o": ["Short answer", "Another answer", "A third answer"]
+    },
+    {
+      "t": "Second question",
+      "ref": "Section label",
+      "why": "Keep these to one sentence. The recipient has the context already.",
+      "o": ["Option A", "Option B", "Option C", "Option D"]
+    },
+    {
+      "t": "Third question",
+      "ref": "Section label",
+      "why": "Every question automatically gets a write-in option, so you do not need to add one.",
+      "o": ["Yes", "No", "Not sure"]
+    }
+  ]
+}
